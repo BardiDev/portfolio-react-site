@@ -1,0 +1,48 @@
+Game cover artwork in Bardi's personal list of influences
+
+The images identify games discussed in My Story. All artwork and trademarks belong to their respective rights holders. These are small editorial references. They are not original BardiDev portfolio work and are not licensed by this project for redistribution. Public availability is not a blanket license. Replace or remove individual covers in Studio as needed.
+
+The following Steam app IDs refer to the publishers' official library capsule artwork. The file names on the left are the local copies. Source URL pattern:
+https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/{APP_ID}/library_600x900.jpg
+Store page pattern:
+https://store.steampowered.com/app/{APP_ID}/
+
+half-life.jpg            70        Half-Life (1998), representing the series
+witcher-3.jpg            292030    The Witcher 3: Wild Hunt
+brothers.jpg             225080    Brothers: A Tale of Two Sons (original)
+heavy-rain.jpg           960910    Heavy Rain
+metal-gear.jpg           2131680   Metal Gear & Metal Gear 2: Solid Snake (official collection of the MSX games)
+baldurs-gate-3.jpg       1086940   Baldur's Gate 3
+final-fantasy-vii.jpg    39140     Final Fantasy VII (classic, not Remake)
+san-andreas.jpg          12120     Grand Theft Auto: San Andreas (classic)
+disco-elysium.jpg        632470    Disco Elysium
+dave-the-diver.jpg       1868140   Dave the Diver
+
+ocarina-of-time.jpg
+Nintendo's 1998 Japanese retail box front, archived by Libretro.
+https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64/blob/master/Named_Boxarts/Zelda%20no%20Densetsu%20-%20Toki%20no%20Ocarina%20(Japan).png
+
+tears-of-the-kingdom.jpg
+Nintendo's English cover illustration for the original Switch release.
+https://en.wikipedia.org/wiki/File:The_Legend_of_Zelda_Tears_of_the_Kingdom_cover.jpg
+https://upload.wikimedia.org/wikipedia/en/f/fb/The_Legend_of_Zelda_Tears_of_the_Kingdom_cover.jpg
+Nintendo product reference: https://www.nintendo.com/jp/zelda/totk/products/soft.html
+
+alan-wake-2.jpg
+Epic Games Store / Remedy Entertainment, standard edition portrait artwork.
+https://store.epicgames.com/en-US/p/alan-wake-2
+https://cdn2.unrealengine.com/egs-alanwake2-remedyentertainment-s2-1200x1600-0ebb9a566b72.jpg
+
+Delivery: local JPEG thumbnails, up to 384 pixels wide. The public website makes no network requests to the above sources to render this shelf.
+
+Additional publisher capsules from Steam (local filename / app ID)
+metal-gear-solid-3.jpg / 2131650 (Master Collection, Vol. 1)
+little-nightmares.jpg / 424840
+inside.jpg / 304430
+god-of-war.jpg / 1593500
+space-marine-2.jpg / 2183900
+bioshock-infinite.jpg / 8870 (BioShock Infinite)
+
+metal-gear-solid-4.jpg — Konami box art, sourced via https://en.wikipedia.org/wiki/File:Mgs4us_cover_small.jpg
+stormwreck.jpg — Wizards of the Coast, Dragons of Stormwreck Isle starter set product image, https://wpn.wizards.com/en/products/dragons-of-stormwreck-isle
+
