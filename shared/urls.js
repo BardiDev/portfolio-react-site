@@ -21,7 +21,8 @@ export const builtInImages = [
   '/images/story/little-space-rock.jpg',
   '/images/story/damavand-dawn.jpg',
   '/images/story/fukang.jpg',
-  '/images/story/devils-tower.jpg'
+  '/images/story/devils-tower.jpg',
+  ...['half-life', 'witcher-3', 'brothers', 'heavy-rain', 'metal-gear', 'ocarina-of-time', 'tears-of-the-kingdom', 'baldurs-gate-3', 'final-fantasy-vii', 'san-andreas', 'disco-elysium', 'dave-the-diver', 'alan-wake-2', 'metal-gear-solid-3', 'metal-gear-solid-4', 'little-nightmares', 'inside', 'god-of-war', 'space-marine-2', 'stormwreck', 'bioshock-infinite'].map(id => '/images/story/games/' + id + '.jpg')
 ];
 
 export function httpsUrl(value) {

@@ -6,10 +6,13 @@ import { builtInImages } from '../shared/urls.js';
 
 const site = JSON.parse(await readFile(new URL('../content/site.json', import.meta.url), 'utf8'));
 
-test('story games without redistributable cover art use the text fallback', () => {
-  assert.ok(site.story.games.length > 0);
-  assert.ok(site.story.games.every(game => game.image === null));
-  assert.equal(builtInImages.some(src => src.startsWith('/images/story/games/')), false);
+test('bundled game covers are JPEGs served from the local public directory', async () => {
+  const covers = builtInImages.filter(src => src.startsWith('/images/story/games/'));
+  assert.ok(covers.length > 0);
+  await Promise.all(covers.map(async src => {
+    const bytes = await readFile(new URL('../public' + src, import.meta.url));
+    assert.deepEqual([...bytes.subarray(0, 3)], [255, 216, 255]);
+  }));
 });
 
 test('portrait covers and optional gallery positions survive publication', () => {
