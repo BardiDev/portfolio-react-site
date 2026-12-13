@@ -153,7 +153,7 @@ test('GitHub sign-in binds a secure session to the authorized user and repositor
   const signed = await signIn(send);
   assert.equal(signed.headers.get('location'),'/studio/');
   const cookie = signed.headers.getSetCookie().find(item => item.startsWith('__Host-bardi-session='));
-  assert.match(cookie,/HttpOnly; Secure; SameSite=Strict/);
+  assert.match(cookie,/HttpOnly; Secure; SameSite=Lax/);
   assert.ok(!cookie.includes(sessionToken));
   assert.ok(!JSON.stringify([...database.rows.values()]).includes(sessionToken));
   const row = database.rows.get(baseEnv.ADMIN_GITHUB_ID);

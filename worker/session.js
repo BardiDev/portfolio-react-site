@@ -34,7 +34,7 @@ export async function startSession(env, token, expiresIn) {
     'INSERT INTO admin_sessions (owner_id, session_hash, ciphertext, expires_at) VALUES (?, ?, ?, ?) ' +
     'ON CONFLICT(owner_id) DO UPDATE SET session_hash = excluded.session_hash, ciphertext = excluded.ciphertext, expires_at = excluded.expires_at'
   ).bind(env.ADMIN_GITHUB_ID, hash, ciphertext, expires).run();
-  return cookie(SESSION, browserToken, duration, 'Strict');
+  return cookie(SESSION, browserToken, duration, 'Lax');
 }
 
 async function sessionHash(request) {
