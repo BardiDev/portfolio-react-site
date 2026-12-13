@@ -1,5 +1,8 @@
 {
   "schemaVersion": 1,
+  "appearance": {
+    "palette": "copper"
+  },
   "languages": [
     {
       "id": "en",
@@ -286,9 +289,11 @@
       },
       "title": {
         "en": "Write to me about anything.",
-        "fa": "هرچی دوست داشتی برام بنویس."
+        "fa": "هرچی دوست داشتی"
       },
-      "accent": {},
+      "accent": {
+        "fa": "برام بنویس."
+      },
       "description": {
         "en": "Got an idea, a question about a project, or a game you think I should play? My inbox is open.",
         "fa": "ایده‌ای داری، دربارهٔ یه پروژه سؤالی داری یا یه بازی سراغ داری که باید امتحانش کنم؟ برام بنویس."
@@ -297,7 +302,9 @@
       "align": "start",
       "titlePosition": "above",
       "blocks": [],
-      "emptyText": {}
+      "emptyText": {
+        "fa": ""
+      }
     },
     "support": {
       "eyebrow": {
@@ -756,6 +763,11 @@
     ]
   },
   "portfolio": {
+    "hero": {
+      "type": "image",
+      "layout": "split",
+      "youtube": ""
+    },
     "game": {
       "title": {
         "en": "On the other side of the bridge",
@@ -1517,7 +1529,8 @@
       "tools": [
         "unreal-engine",
         "level-design",
-        "environment-art"
+        "environment-art",
+        "godot"
       ],
       "tags": {
         "en": [
