@@ -268,10 +268,10 @@
         "src": "/images/avatar.png",
         "alt": {
           "en": "BardiDev avatar",
-          "fa": "آواتار باردی"
+          "fa": "آواتار بردی"
         },
         "ratio": "1:1",
-        "fit": "contain",
+        "fit": "cover",
         "focus": "center"
       },
       "align": "start",
