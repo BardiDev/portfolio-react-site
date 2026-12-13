@@ -2432,133 +2432,320 @@
         "title": {
           "en": "The Half-Life Series"
         },
-        "image": null
+        "image": {
+          "src": "/images/story/games/half-life.jpg",
+          "alt": {
+            "en": "The Half-Life Series cover",
+            "fa": "جلد The Half-Life Series"
+          },
+          "ratio": "2:3",
+          "fit": "contain",
+          "focus": "center"
+        }
       },
       {
         "id": "witcher-3",
         "title": {
           "en": "The Witcher 3"
         },
-        "image": null
+        "image": {
+          "src": "/images/story/games/witcher-3.jpg",
+          "alt": {
+            "en": "The Witcher 3 cover",
+            "fa": "جلد The Witcher 3"
+          },
+          "ratio": "2:3",
+          "fit": "contain",
+          "focus": "center"
+        }
       },
       {
         "id": "brothers",
         "title": {
           "en": "Brothers: A Tale of Two Sons"
         },
-        "image": null
+        "image": {
+          "src": "/images/story/games/brothers.jpg",
+          "alt": {
+            "en": "Brothers: A Tale of Two Sons cover",
+            "fa": "جلد Brothers: A Tale of Two Sons"
+          },
+          "ratio": "2:3",
+          "fit": "contain",
+          "focus": "center"
+        }
       },
       {
         "id": "heavy-rain",
         "title": {
           "en": "Heavy Rain"
         },
-        "image": null
+        "image": {
+          "src": "/images/story/games/heavy-rain.jpg",
+          "alt": {
+            "en": "Heavy Rain cover",
+            "fa": "جلد Heavy Rain"
+          },
+          "ratio": "2:3",
+          "fit": "contain",
+          "focus": "center"
+        }
       },
       {
         "id": "metal-gear-solid-3",
         "title": {
           "en": "Metal Gear Solid 3: Snake Eater"
         },
-        "image": null
+        "image": {
+          "src": "/images/story/games/metal-gear-solid-3.jpg",
+          "alt": {
+            "en": "Metal Gear Solid 3: Snake Eater",
+            "fa": "Metal Gear Solid 3: Snake Eater"
+          },
+          "ratio": "2:3",
+          "fit": "contain",
+          "focus": "center"
+        }
       },
       {
         "id": "metal-gear-solid-4",
         "title": {
           "en": "Metal Gear Solid 4: Guns of the Patriots"
         },
-        "image": null
+        "image": {
+          "src": "/images/story/games/metal-gear-solid-4.jpg",
+          "alt": {
+            "en": "Metal Gear Solid 4: Guns of the Patriots",
+            "fa": "Metal Gear Solid 4: Guns of the Patriots"
+          },
+          "ratio": "2:3",
+          "fit": "contain",
+          "focus": "center"
+        }
       },
       {
         "id": "ocarina-of-time",
         "title": {
           "en": "The Legend of Zelda: Ocarina of Time"
         },
-        "image": null
+        "image": {
+          "src": "/images/story/games/ocarina-of-time.jpg",
+          "alt": {
+            "en": "The Legend of Zelda: Ocarina of Time cover",
+            "fa": "جلد The Legend of Zelda: Ocarina of Time"
+          },
+          "ratio": "2:3",
+          "fit": "contain",
+          "focus": "center"
+        }
       },
       {
         "id": "tears-of-the-kingdom",
         "title": {
           "en": "The Legend of Zelda: Tears of the Kingdom"
         },
-        "image": null
+        "image": {
+          "src": "/images/story/games/tears-of-the-kingdom.jpg",
+          "alt": {
+            "en": "The Legend of Zelda: Tears of the Kingdom cover",
+            "fa": "جلد The Legend of Zelda: Tears of the Kingdom"
+          },
+          "ratio": "2:3",
+          "fit": "contain",
+          "focus": "center"
+        }
       },
       {
         "id": "baldurs-gate-3",
         "title": {
           "en": "Baldur's Gate 3"
         },
-        "image": null
+        "image": {
+          "src": "/images/story/games/baldurs-gate-3.jpg",
+          "alt": {
+            "en": "Baldur's Gate 3 cover",
+            "fa": "جلد Baldur's Gate 3"
+          },
+          "ratio": "2:3",
+          "fit": "contain",
+          "focus": "center"
+        }
       },
       {
         "id": "final-fantasy-vii",
         "title": {
           "en": "Final Fantasy VII (Original)"
         },
-        "image": null
+        "image": {
+          "src": "/images/story/games/final-fantasy-vii.jpg",
+          "alt": {
+            "en": "Final Fantasy VII (Original) cover",
+            "fa": "جلد Final Fantasy VII (Original)"
+          },
+          "ratio": "2:3",
+          "fit": "contain",
+          "focus": "center"
+        }
       },
       {
         "id": "san-andreas",
         "title": {
           "en": "GTA: San Andreas"
         },
-        "image": null
+        "image": {
+          "src": "/images/story/games/san-andreas.jpg",
+          "alt": {
+            "en": "GTA: San Andreas cover",
+            "fa": "جلد GTA: San Andreas"
+          },
+          "ratio": "2:3",
+          "fit": "contain",
+          "focus": "center"
+        }
       },
       {
         "id": "disco-elysium",
         "title": {
           "en": "Disco Elysium"
         },
-        "image": null
+        "image": {
+          "src": "/images/story/games/disco-elysium.jpg",
+          "alt": {
+            "en": "Disco Elysium cover",
+            "fa": "جلد Disco Elysium"
+          },
+          "ratio": "2:3",
+          "fit": "contain",
+          "focus": "center"
+        }
       },
       {
         "id": "dave-the-diver",
         "title": {
           "en": "Dave the Diver"
         },
-        "image": null
+        "image": {
+          "src": "/images/story/games/dave-the-diver.jpg",
+          "alt": {
+            "en": "Dave the Diver cover",
+            "fa": "جلد Dave the Diver"
+          },
+          "ratio": "2:3",
+          "fit": "contain",
+          "focus": "center"
+        }
       },
       {
         "id": "alan-wake-2",
         "title": {
           "en": "Alan Wake 2"
         },
-        "image": null
+        "image": {
+          "src": "/images/story/games/alan-wake-2.jpg",
+          "alt": {
+            "en": "Alan Wake 2 cover",
+            "fa": "جلد Alan Wake 2"
+          },
+          "ratio": "2:3",
+          "fit": "contain",
+          "focus": "center"
+        }
       },
       {
         "id": "little-nightmares",
         "title": {
           "en": "Little Nightmares"
         },
-        "image": null
+        "image": {
+          "src": "/images/story/games/little-nightmares.jpg",
+          "alt": {
+            "en": "Little Nightmares",
+            "fa": "Little Nightmares"
+          },
+          "ratio": "2:3",
+          "fit": "contain",
+          "focus": "center"
+        }
       },
       {
         "id": "inside",
         "title": {
           "en": "INSIDE"
         },
-        "image": null
+        "image": {
+          "src": "/images/story/games/inside.jpg",
+          "alt": {
+            "en": "INSIDE",
+            "fa": "INSIDE"
+          },
+          "ratio": "2:3",
+          "fit": "contain",
+          "focus": "center"
+        }
       },
       {
         "id": "god-of-war",
         "title": {
           "en": "God of War"
         },
-        "image": null
+        "image": {
+          "src": "/images/story/games/god-of-war.jpg",
+          "alt": {
+            "en": "God of War",
+            "fa": "God of War"
+          },
+          "ratio": "2:3",
+          "fit": "contain",
+          "focus": "center"
+        }
       },
       {
         "id": "space-marine-2",
         "title": {
           "en": "Warhammer 40,000: Space Marine 2"
         },
-        "image": null
+        "image": {
+          "src": "/images/story/games/space-marine-2.jpg",
+          "alt": {
+            "en": "Warhammer 40,000: Space Marine 2",
+            "fa": "Warhammer 40,000: Space Marine 2"
+          },
+          "ratio": "2:3",
+          "fit": "contain",
+          "focus": "center"
+        }
       },
       {
         "id": "stormwreck",
         "title": {
           "en": "Dungeons & Dragons Starter Set: Dragons of Stormwreck Isle"
         },
-        "image": null
+        "image": {
+          "src": "/images/story/games/stormwreck.jpg",
+          "alt": {
+            "en": "Dungeons & Dragons Starter Set: Dragons of Stormwreck Isle",
+            "fa": "Dungeons & Dragons Starter Set: Dragons of Stormwreck Isle"
+          },
+          "ratio": "2:3",
+          "fit": "contain",
+          "focus": "center"
+        }
+      },
+      {
+        "id": "bioshock-infinite",
+        "title": {
+          "en": "BioShock Infinite"
+        },
+        "image": {
+          "src": "/images/story/games/bioshock-infinite.jpg",
+          "alt": {
+            "en": "BioShock Infinite cover",
+            "fa": "جلد BioShock Infinite"
+          },
+          "ratio": "2:3",
+          "fit": "contain",
+          "focus": "center"
+        }
       }
     ],
     "gamesPlacement": "after:childhood"
