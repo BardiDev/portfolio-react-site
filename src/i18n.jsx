@@ -28,8 +28,17 @@ export function LanguageProvider({ children, site = initialSite, locale, publicB
   const { id: lang, dir } = language;
   useEffect(() => {
     if (!persist) return;
-    document.documentElement.lang = lang;
-    document.documentElement.dir = dir;
+    const root = document.documentElement;
+    // The prerendered shell is built with the default language. When a
+    // returning visitor has chosen another one, fix the static markup before
+    // hydration so the no-JS and pre-hydration views stay in sync too.
+    if (root.lang !== lang || root.dir !== dir) {
+      const html = root.outerHTML;
+      root.innerHTML = '';
+      root.insertAdjacentHTML('beforeend', html.slice(html.indexOf('>') + 1, html.lastIndexOf('</html>')));
+    }
+    root.lang = lang;
+    root.dir = dir;
   }, [lang, dir, persist]);
 
   const value = {
