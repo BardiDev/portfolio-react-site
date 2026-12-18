@@ -97,9 +97,13 @@ function MessageForm({ privateContact, email, visible = true }) {
         signal
       }));
       if (response.ok) { form.reset(); setStatus('sent'); }
-      else setStatus(response.status === 429 ? 'contactLimited' : 'contactError');
+      else if (response.status === 429) setStatus('contactLimited');
+      // A misconfigured or offline backend must not look like a bad captcha;
+      // offer the direct email route instead of a dead end.
+      else if (!response.ok && (response.status === 502 || response.status === 503)) setStatus(email ? 'deliveryFailed' : 'contactError');
+      else setStatus('contactError');
     } catch {
-      setStatus('contactError');
+      setStatus(email ? 'deliveryFailed' : 'contactError');
     } finally {
       setToken('');
       challenge.current?.api.reset(challenge.current.widget);
